@@ -1,0 +1,6 @@
+{
+  "name": "CueUp",
+  "description": "CueUp — From Your Voice to the Kitchen. Voice-first restaurant reservation and advance kitchen preparation coordination platform connecting diners and kitchen operations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
